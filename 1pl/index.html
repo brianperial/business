@@ -642,6 +642,14 @@ img.ava{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px sol
 #b21b .tbl.prof td,#b21b .tbl.prof th{padding-block:5px}
 #b21b .tbl.prof tr.grp th{padding-block:8px 2px}
 #b21b .alt{padding-block:8px}
+.tbl.yr.y3{min-width:640px}
+.tbl.yr.y3 th[scope=row] .en{display:inline;margin:0 0 0 8px;font:400 12.5px var(--f-body);letter-spacing:0;color:var(--ink2)}
+.tbl.yr.y3 td.txt small{font-family:var(--f-body)}
+.tbl.yr.y3 thead th small.ytd{display:block;font:500 11px var(--f-body);letter-spacing:0;color:var(--ink2);margin-top:2px}
+.tbl.yr.y3 td .ph{font-style:normal}
+.team.t4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.team.t4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.team.t4{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <style>[hidden]{display:none!important}body{margin:0}</style></head><body>
@@ -1012,9 +1020,10 @@ img.ava{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px sol
   <section class="slide pg" id="b8" data-nav="团队" aria-label="团队">
     <h2>团队与合作方</h2>
     <div class="lab">核心成员</div>
-    <div class="team">
-      <div class="mem"><img class="ava" src="img/jenny.jpg" alt="Jenny" width="96" height="96"><b class="nm">Jenny</b><span class="bio">原携程网 CFO<br>原百度资本创始合伙人</span></div>
+    <div class="team t4">
+      <div class="mem"><img class="ava" src="img/yan.jpg" alt="Yan" width="96" height="96"><b class="nm">Yan</b><span class="bio">原桥水基金合伙人</span></div>
       <div class="mem"><img class="ava" src="img/brian.jpg" alt="Brian" width="96" height="96"><b class="nm">Brian</b><span class="bio">原优客工场联合创始人、CFO</span></div>
+      <div class="mem"><img class="ava" src="img/vincent.jpg" alt="Vincent" width="96" height="96"><b class="nm">Vincent</b><span class="bio">Jane Street MD</span></div>
       <div class="mem"><img class="ava" src="img/light.jpg" alt="Light" width="96" height="96"><b class="nm">Light</b><span class="bio">Scale AI 高级工程师</span></div>
     </div>
     <div class="lab">外部服务商</div>
@@ -1022,6 +1031,8 @@ img.ava{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px sol
       <div class="lg"><img src="img/schwab.svg" alt="Charles Schwab" height="48"></div>
       <div class="lg"><img src="img/wise.svg" alt="Wise" height="30"></div>
       <div class="lg"><img src="img/scale.svg" alt="Scale AI" height="30"></div>
+      <div class="lg"><img src="img/thinkorswim.png" alt="thinkorswim by TD Ameritrade" height="40"></div>
+      <div class="lg"><img src="img/render.png" alt="Render" height="26"></div>
     </div>
   </section>
 
@@ -1047,15 +1058,15 @@ img.ava{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px sol
   <section class="slide pg" id="b10" data-nav="期权体系业绩" aria-label="期权体系业绩">
     <h2>期权体系</h2>
     <div class="tw">
-      <table class="tbl yr">
-        <thead><tr><th></th><th>2024</th><th>2025</th></tr></thead>
+      <table class="tbl yr y3">
+        <thead><tr><th></th><th>2024</th><th>2025</th><th>2026<small class="ytd">截至 11/30 · YTD</small></th></tr></thead>
         <tbody>
-          <tr class="hi"><th scope="row">年度收益</th><td>+87.1%</td><td>+66.5%</td></tr>
-          <tr class="hi"><th scope="row">投资人收益</th><td>+34.8%</td><td>+27.1%</td></tr>
-          <tr><th scope="row">对比标普 500</th><td>+63.8 pp<small>标普 +23.3%</small></td><td>+50.1 pp<small>标普 +16.4%</small></td></tr>
-          <tr class="neg"><th scope="row">最大回撤</th><td>-19%</td><td>-6.4%</td></tr>
-          <tr><th scope="row">年化波动率</th><td>20%</td><td>9.8%</td></tr>
-          <tr><th scope="row">标的</th><td class="txt">个股 + 指数 ETF</td><td class="txt">指数</td></tr>
+          <tr class="hi"><th scope="row">年度收益<span class="en">Annual return</span></th><td>+87.1%</td><td>+66.5%</td><td>+77.3%</td></tr>
+          <tr class="hi"><th scope="row">投资人收益<span class="en">Investor return</span></th><td>+34.8%</td><td>+27.1%</td><td>+31.0%</td></tr>
+          <tr><th scope="row">对比标普 500<span class="en">vs. S&amp;P 500</span></th><td>+63.8 pp<small>标普 S&amp;P +23.3%</small></td><td>+50.1 pp<small>标普 S&amp;P +16.4%</small></td><td>+70.0 pp<small>标普 S&amp;P +7.3%</small></td></tr>
+          <tr class="neg"><th scope="row">最大回撤<span class="en">Max drawdown</span></th><td>-19%</td><td>-6.4%</td><td>-8.4%</td></tr>
+          <tr><th scope="row">年化波动率<span class="en">Annualized volatility</span></th><td>20%</td><td>9.8%</td><td>7%</td></tr>
+          <tr><th scope="row">标的<span class="en">Underlyings</span></th><td class="txt">个股 + 指数 ETF<small>Single stocks + index ETFs</small></td><td class="txt">指数<small>Indices</small></td><td class="txt">指数<small>Indices</small></td></tr>
         </tbody>
       </table>
     </div>
